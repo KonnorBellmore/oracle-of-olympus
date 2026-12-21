@@ -1,0 +1,120 @@
+/* Shared styles give every page a consistent mythology-inspired appearance. */
+:root {
+    --bg: #141918;
+    --panel: #222a28;
+    --gold: #e6c47d;
+    --text: #f6f0e5;
+    --muted: #c6c9bd;
+    --line: #45504a;
+}
+* { box-sizing: border-box; }
+body {
+    margin: 0;
+    background: radial-gradient(ellipse at top, #303b31, var(--bg) 65%);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.65;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+a { color: var(--gold); }
+a:hover { color: #fff1cb; }
+a:focus-visible, button:focus-visible, input:focus-visible {
+    outline: 3px solid #fff1cb;
+    outline-offset: 4px;
+}
+.site-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 20px max(5%, calc((100% - 1100px) / 2));
+    border-bottom: 1px solid var(--line);
+    background: #171d1c;
+}
+.brand {
+    font-family: Georgia, serif;
+    font-size: 1.3rem;
+    font-weight: bold;
+    text-decoration: none;
+}
+nav { display: flex; flex-wrap: wrap; gap: 18px; }
+nav a { text-decoration: none; color: var(--text); }
+nav a[aria-current="page"] { color: var(--gold); border-bottom: 2px solid var(--gold); }
+main { width: min(92%, 1000px); margin: 36px auto; flex: 1; }
+h1, h2, legend { font-family: Georgia, "Times New Roman", serif; line-height: 1.2; }
+h1 { font-size: clamp(2.1rem, 6vw, 3.6rem); margin: 10px 0 16px; }
+h2 { font-size: 1.5rem; margin: 0 0 8px; }
+p { margin: 10px 0 16px; }
+.hero, .panel {
+    background: var(--panel);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+.hero {
+    padding: 52px 24px;
+    text-align: center;
+    border-top: 3px solid var(--gold);
+    background: radial-gradient(ellipse at top, #354239, var(--panel) 75%);
+}
+.hero p { max-width: 620px; margin: 14px auto 24px; }
+.emblem, .deity-symbol {
+    color: var(--gold);
+    font-family: Georgia, serif;
+    line-height: 1;
+    display: inline-block;
+}
+.emblem { font-size: 4.5rem; margin-bottom: 12px; }
+.deity-symbol { font-size: 2.6rem; margin-bottom: 20px; }
+.eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 2px; font-size: .78rem; }
+.button {
+    display: inline-block;
+    padding: 12px 21px;
+    border: 1px solid var(--gold);
+    border-radius: 6px;
+    color: #1a1e1b;
+    background: var(--gold);
+    text-decoration: none;
+    font: bold 1rem Arial, sans-serif;
+    line-height: 1.4;
+    cursor: pointer;
+}
+.button:hover { background: #f8dfaa; color: #141918; }
+.button.secondary { color: var(--gold); background: transparent; }
+.button.secondary:hover { background: #354239; color: #fff1cb; }
+.actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 24px; align-items: start; }
+.cards.two { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.panel { padding: 25px; }
+.domain { color: var(--gold); }
+.page-intro { margin-bottom: 26px; }
+.page-intro p, .site-footer p { color: var(--muted); }
+.center { text-align: center; margin: 30px 0; }
+.deity-card button { width: 100%; }
+.deity-details { margin-top: 18px; }
+.question { margin: 22px 0; min-width: 0; }
+.question legend { padding: 0 10px; color: var(--gold); font-weight: bold; font-size: 1.25rem; }
+.option {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    padding: 10px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+.option:hover, .option:focus-within { background: #354239; }
+input[type="radio"] { accent-color: var(--gold); width: 18px; height: 18px; flex-shrink: 0; }
+.progress-panel { padding: 12px 0; color: var(--muted); }
+progress { width: 100%; height: 12px; accent-color: var(--gold); display: block; margin-top: 8px; }
+.site-footer { text-align: center; border-top: 1px solid var(--line); padding: 16px; font-size: .9rem; }
+.site-footer p { margin: 3px; }
+/* Stack cards and navigation on narrower screens. */
+@media (max-width: 700px) {
+    .cards, .cards.two { grid-template-columns: 1fr; }
+    main { margin: 24px auto; }
+    .hero { padding: 36px 16px; }
+    .site-header { align-items: flex-start; flex-direction: column; }
+    nav { gap: 12px; }
+}

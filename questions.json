@@ -1,0 +1,10 @@
+[
+  {"question":"Which quality do you value most?","options":[{"label":"Leadership","deity":"zeus"},{"label":"Wisdom","deity":"athena"},{"label":"Creativity","deity":"apollo"},{"label":"Independence","deity":"artemis"}]},
+  {"question":"Where would you rather spend your time?","options":[{"label":"In the mountains","deity":"zeus"},{"label":"By the ocean","deity":"poseidon"},{"label":"In a library","deity":"athena"},{"label":"In the forest","deity":"artemis"}]},
+  {"question":"How do you respond to a challenge?","options":[{"label":"Trust my instincts","deity":"poseidon"},{"label":"Make a careful plan","deity":"athena"},{"label":"Find an imaginative solution","deity":"apollo"},{"label":"Stay calm and think privately","deity":"hades"}]},
+  {"question":"What motivates you most?","options":[{"label":"Making a meaningful impact","deity":"zeus"},{"label":"Experiencing adventure","deity":"poseidon"},{"label":"Expressing myself","deity":"apollo"},{"label":"Finding inner peace","deity":"hades"}]},
+  {"question":"Which gift would you choose?","options":[{"label":"A compass for exploring","deity":"artemis"},{"label":"A handcrafted musical instrument","deity":"apollo"},{"label":"An ancient book of secrets","deity":"hades"},{"label":"A collection of strategy games","deity":"athena"}]},
+  {"question":"What role suits you in a group?","options":[{"label":"The person who takes charge","deity":"zeus"},{"label":"The spontaneous adventurer","deity":"poseidon"},{"label":"The independent explorer","deity":"artemis"},{"label":"The quiet observer","deity":"hades"}]},
+  {"question":"Which element feels most like you?","options":[{"label":"A powerful thunderstorm","deity":"zeus"},{"label":"A restless sea","deity":"poseidon"},{"label":"The warm sunlight","deity":"apollo"},{"label":"The silence of the night","deity":"hades"}]},
+  {"question":"What would your ideal legacy be?","options":[{"label":"Standing up for what is right","deity":"zeus"},{"label":"Sharing knowledge with others","deity":"athena"},{"label":"Protecting nature and freedom","deity":"artemis"},{"label":"Remaining loyal to my values","deity":"hades"}]}
+]
